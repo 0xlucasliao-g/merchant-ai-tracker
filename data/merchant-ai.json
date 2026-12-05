@@ -1,0 +1,4645 @@
+{
+ "meta": {
+  "title": "Merchant AI & MCP Adoption Tracker",
+  "last_updated": "2026-12-05",
+  "description": "Independent tracker of AI and Model Context Protocol (MCP) adoption across the software restaurants, shops and SMEs run on.",
+  "scope_note": "Public evidence only (vendor docs, press releases, filings, reputable press). 'None' means no public evidence was found, not proof of absence."
+ },
+ "segments": [
+  {
+   "id": "payments",
+   "label": "Payments & POS",
+   "icon": "💳"
+  },
+  {
+   "id": "restaurant",
+   "label": "Restaurant reservations & ops",
+   "icon": "🍽️"
+  },
+  {
+   "id": "ordering",
+   "label": "Ordering & delivery",
+   "icon": "🛵"
+  },
+  {
+   "id": "web",
+   "label": "Website & ecommerce builders",
+   "icon": "🛍️"
+  },
+  {
+   "id": "marketing",
+   "label": "Marketing & CRM",
+   "icon": "📣"
+  },
+  {
+   "id": "booking",
+   "label": "Booking & scheduling",
+   "icon": "📅"
+  },
+  {
+   "id": "backoffice",
+   "label": "Accounting & back office",
+   "icon": "🧾"
+  },
+  {
+   "id": "reviews",
+   "label": "Reviews & support",
+   "icon": "⭐"
+  }
+ ],
+ "mcp_states": [
+  {
+   "id": "live",
+   "label": "Live",
+   "points": 1.0,
+   "desc": "Generally available and documented."
+  },
+  {
+   "id": "beta",
+   "label": "Beta",
+   "points": 0.66,
+   "desc": "Beta, preview, early access or limited release."
+  },
+  {
+   "id": "partner",
+   "label": "Partner-only",
+   "points": 0.66,
+   "desc": "First-party MCP/app exists but only inside a partner surface (e.g. a ChatGPT app), no public endpoint."
+  },
+  {
+   "id": "announced",
+   "label": "Announced",
+   "points": 0.25,
+   "desc": "Publicly announced or endorsed, not usable yet."
+  },
+  {
+   "id": "community",
+   "label": "Community only",
+   "points": 0.1,
+   "desc": "Only unofficial third-party servers exist."
+  },
+  {
+   "id": "none",
+   "label": "None",
+   "points": 0,
+   "desc": "No public evidence found."
+  },
+  {
+   "id": "unknown",
+   "label": "Unknown",
+   "points": 0,
+   "desc": "Evidence unclear or conflicting."
+  }
+ ],
+ "mcp_dims": [
+  {
+   "id": "native",
+   "label": "Native MCP",
+   "weight": 15,
+   "desc": "An official, first-party MCP server exists (any audience)."
+  },
+  {
+   "id": "client",
+   "label": "Client-facing MCP / agent channel",
+   "weight": 20,
+   "desc": "The merchant's customers (diners, shoppers, clients) or their AI agents can discover, book or buy through MCP or an agent-commerce channel (ChatGPT/Claude apps, ACP, UCP)."
+  },
+  {
+   "id": "internal",
+   "label": "Internal / operator MCP",
+   "weight": 15,
+   "desc": "The merchant or owner uses MCP from their own AI tools to run their back office."
+  }
+ ],
+ "feature_values": [
+  {
+   "id": "yes",
+   "label": "Yes",
+   "points": 1.0
+  },
+  {
+   "id": "beta",
+   "label": "Beta",
+   "points": 0.66
+  },
+  {
+   "id": "partner",
+   "label": "Via partner",
+   "points": 0.5
+  },
+  {
+   "id": "announced",
+   "label": "Announced",
+   "points": 0.25
+  },
+  {
+   "id": "no",
+   "label": "No",
+   "points": 0
+  },
+  {
+   "id": "unknown",
+   "label": "Unknown",
+   "points": 0
+  }
+ ],
+ "features": [
+  {
+   "id": "chatbot",
+   "label": "Customer-facing chatbot",
+   "weight": 10
+  },
+  {
+   "id": "assistant",
+   "label": "AI assistant for merchants",
+   "weight": 12
+  },
+  {
+   "id": "voice",
+   "label": "AI voice / phone answering",
+   "weight": 8
+  },
+  {
+   "id": "content",
+   "label": "AI content, marketing & personalisation",
+   "weight": 6
+  },
+  {
+   "id": "llm_apps",
+   "label": "ChatGPT / Claude / Gemini integrations",
+   "weight": 6
+  },
+  {
+   "id": "agentic",
+   "label": "Agentic checkout / booking",
+   "weight": 8
+  }
+ ],
+ "levels": [
+  {
+   "id": "leading",
+   "label": "Leading",
+   "min": 65
+  },
+  {
+   "id": "active",
+   "label": "Active",
+   "min": 40
+  },
+  {
+   "id": "early",
+   "label": "Early",
+   "min": 15
+  },
+  {
+   "id": "minimal",
+   "label": "Minimal",
+   "min": 1
+  },
+  {
+   "id": "none",
+   "label": "None",
+   "min": 0
+  }
+ ],
+ "tiers": [
+  {
+   "id": "t1",
+   "label": "< 10k",
+   "min": 0,
+   "max": 9999
+  },
+  {
+   "id": "t2",
+   "label": "10k – 100k",
+   "min": 10000,
+   "max": 99999
+  },
+  {
+   "id": "t3",
+   "label": "100k – 1M",
+   "min": 100000,
+   "max": 999999
+  },
+  {
+   "id": "t4",
+   "label": "1M +",
+   "min": 1000000,
+   "max": null
+  },
+  {
+   "id": "tu",
+   "label": "Undisclosed",
+   "min": null,
+   "max": null
+  }
+ ],
+ "platforms": [
+  {
+   "id": "stripe",
+   "name": "Stripe",
+   "segment": "payments",
+   "owner": "Stripe (private)",
+   "url": "https://stripe.com",
+   "clients": [
+    "ecommerce",
+    "saas",
+    "platforms",
+    "retail"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "SMB to enterprise",
+   "scale": {
+    "figure": 5000000,
+    "unit": "businesses (direct or via platforms)",
+    "as_of": "2026-02",
+    "estimate": false,
+    "sources": [
+     "https://stripe.com/annual-updates/2025"
+    ],
+    "display": "5M+"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official remote server at mcp.stripe.com: API read/write, docs search, Atlas, Sigma, Stripe Directory (private preview).",
+     "sources": [
+      "https://docs.stripe.com/mcp"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "Co-created the Agentic Commerce Protocol (ACP) with OpenAI and Meta; powers Instant Checkout in ChatGPT and Microsoft Copilot Checkout via the Agentic Commerce Suite.",
+     "sources": [
+      "https://docs.stripe.com/agentic-commerce/protocols/acp",
+      "https://stripe.com/blog/three-agentic-commerce-trends-nrf-2026"
+     ]
+    },
+    "internal": {
+     "status": "live",
+     "note": "Same MCP server lets a business's own agents read and write Stripe data (payments, customers, billing) with tool approval.",
+     "sources": [
+      "https://docs.stripe.com/mcp"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "note": "Stripe does not host a storefront chat for merchants' customers.",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Stripe Dashboard assistant + Sigma Assistant",
+     "sources": [
+      "https://docs.stripe.com/assistant"
+     ]
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "Agent plugins for Claude/Cursor etc. that configure the MCP",
+     "sources": [
+      "https://docs.stripe.com/agents"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "ACP, Link Agent Wallet, Instant Checkout in ChatGPT",
+     "sources": [
+      "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet"
+     ]
+    }
+   },
+   "summary": "The reference implementation for agent payments: official MCP plus co-author of ACP, with checkout live in ChatGPT and Copilot.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "square",
+   "name": "Square",
+   "segment": "payments",
+   "owner": "Block (NYSE: XYZ)",
+   "url": "https://squareup.com",
+   "clients": [
+    "restaurants",
+    "retail",
+    "services"
+   ],
+   "regions": [
+    "US",
+    "CA",
+    "UK",
+    "AU",
+    "JP",
+    "IE",
+    "FR",
+    "ES"
+   ],
+   "size_focus": "Micro to mid-size",
+   "scale": {
+    "figure": 4500000,
+    "unit": "sellers",
+    "as_of": "2025-12-31",
+    "estimate": false,
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/1512673/000162828026012254/xyz-20251231.htm"
+    ],
+    "display": "4.5M+"
+   },
+   "mcp": {
+    "native": {
+     "status": "beta",
+     "note": "Hosted remote MCP at mcp.squareup.com (OAuth) plus open-source local server; developer docs still label it Beta, while Square's Nov 2026 release calls it an 'improved Square MCP' available to US sellers.",
+     "sources": [
+      "https://developer.squareup.com/docs/mcp",
+      "https://squareup.com/us/en/press/introducing-squaremates"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "ChatGPT app and Claude plugin (1 Jul 2026) let diners discover eligible US food & beverage sellers, see menus and place orders that route into Square POS/KDS.",
+     "sources": [
+      "https://squareup.com/us/en/press/claude-chatgpt-integrations"
+     ]
+    },
+    "internal": {
+     "status": "beta",
+     "note": "Sellers connect Square to ChatGPT, Claude, Goose etc. to query and change orders, catalog, customers, inventory and invoices.",
+     "sources": [
+      "https://developer.squareup.com/docs/mcp"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Squaremates (GA Nov 2026, evolution of Managerbot)",
+     "sources": [
+      "https://squareup.com/us/en/press/introducing-squaremates"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "Square app in ChatGPT, Claude plugin",
+     "sources": [
+      "https://squareup.com/us/en/press/claude-chatgpt-integrations"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Orders placed inside ChatGPT/Claude flow into Square POS",
+     "sources": [
+      "https://squareup.com/us/en/press/claude-chatgpt-integrations"
+     ]
+    }
+   },
+   "summary": "One of the most complete stacks: an agent for sellers (Squaremates), an MCP for their own AI tools and live diner ordering inside ChatGPT and Claude.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "toast",
+   "name": "Toast",
+   "segment": "payments",
+   "owner": "Toast (NYSE: TOST)",
+   "url": "https://pos.toasttab.com",
+   "clients": [
+    "restaurants"
+   ],
+   "regions": [
+    "US",
+    "CA",
+    "UK",
+    "IE"
+   ],
+   "size_focus": "SMB to enterprise chains",
+   "scale": {
+    "figure": 189000,
+    "unit": "locations",
+    "as_of": "2026-09-30",
+    "estimate": false,
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/1650164/000165016426000214/tost-20260930xexhibit991.htm"
+    ],
+    "display": "~189k"
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "No official Toast MCP server found; Toast IQ runs inside Toast's own apps.",
+     "sources": [
+      "https://elaichi.ai/blog/restaurant-ops-claude-toast-orders/"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "No first-party ChatGPT/agent ordering channel found as of Dec 2026.",
+     "sources": []
+    },
+    "internal": {
+     "status": "none",
+     "note": "No operator MCP; standard API credentials are read-only, partner-gated.",
+     "sources": [
+      "https://elaichi.ai/blog/restaurant-ops-claude-toast-orders/"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Toast IQ (used by 125k+ US locations per Toast)",
+     "sources": [
+      "https://pos.toasttab.com/products/toast-iq",
+      "https://pos.toasttab.com/blog/data/q1-2026-restaurant-ai-pos-trends"
+     ]
+    },
+    "voice": {
+     "value": "partner",
+     "name": "Certified partners Loman AI and Incept AI answer calls and push orders to Toast POS",
+     "sources": [
+      "https://support.toasttab.com/en/article/Get-Started-With-the-LomanAI-Integration",
+      "https://www.businesswire.com/news/home/20260720599451/en/Loman-AI-Joins-the-Toast-Partner-Ecosystem-to-Answer-Every-Restaurant-Phone-Call-247"
+     ]
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Strong in-product AI (Toast IQ) but no MCP and no agent ordering channel yet; voice comes via certified partners.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "clover",
+   "name": "Clover",
+   "segment": "payments",
+   "owner": "Fiserv (NYSE: FI)",
+   "url": "https://www.clover.com",
+   "clients": [
+    "restaurants",
+    "retail",
+    "services"
+   ],
+   "regions": [
+    "US",
+    "CA",
+    "UK",
+    "IE",
+    "DE",
+    "AT"
+   ],
+   "size_focus": "Micro to mid-size",
+   "scale": {
+    "figure": null,
+    "unit": "merchant locations",
+    "as_of": "2026-09-30",
+    "estimate": false,
+    "sources": [
+     "https://fiserv.gcs-web.com/static-files/b2a63543-3dbd-4b80-bce8-dbfe00f5fa28"
+    ],
+    "display": "Undisclosed",
+    "note": "Fiserv does not publish a Clover location count; Klarna went live at 100,000 US Clover locations (a subset) in Oct 2026."
+   },
+   "mcp": {
+    "native": {
+     "status": "community",
+     "note": "No official Clover POS MCP; community servers wrap the REST API. Fiserv's official MCP covers only EMEA gateway payment links.",
+     "sources": [
+      "https://github.com/cotlet-connect/clover-mcp",
+      "https://docs.fiserv.dev/public/docs/agentic-payment-link"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "Nov 2026 tools target SEO/answer-engine visibility in AI shopping, not an agent transaction channel.",
+     "sources": [
+      "https://www.globenewswire.com/news-release/2026/11/10/3399522/0/en/clover-helps-small-businesses-get-discovered-and-sell-anywhere-in-the-age-of-ai-shopping.html"
+     ]
+    },
+    "internal": {
+     "status": "community",
+     "note": "Community-only MCP servers for orders/inventory/reporting.",
+     "sources": [
+      "https://github.com/cotlet-connect/clover-mcp"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "note": "Clover markets AI time-savers but no named assistant was confirmed.",
+     "sources": []
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "AI Website Builder + SEO/AEO for AI shopping (Nov 2026)",
+     "sources": [
+      "https://www.globenewswire.com/news-release/2026/11/10/3399522/0/en/clover-helps-small-businesses-get-discovered-and-sell-anywhere-in-the-age-of-ai-shopping.html"
+     ]
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Early: AI website building and AI-search visibility launched Nov 2026; MCP only via community servers.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "lightspeed",
+   "name": "Lightspeed",
+   "segment": "payments",
+   "owner": "Lightspeed Commerce (NYSE/TSX: LSPD)",
+   "url": "https://www.lightspeedhq.com",
+   "clients": [
+    "retail",
+    "restaurants",
+    "golf"
+   ],
+   "regions": [
+    "Global (100+ countries)",
+    "NA retail",
+    "EU hospitality"
+   ],
+   "size_focus": "SMB to mid-market",
+   "scale": {
+    "figure": 150000,
+    "unit": "customer locations",
+    "as_of": "2026-03-31",
+    "estimate": false,
+    "sources": [
+     "https://www.lightspeedhq.com/news/lightspeed-announces-fourth-quarter-and-full-year-2026-financial-results-and-provides-outlook-for-fiscal-2027/"
+    ],
+    "display": "~150k"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Hosted MCP servers for its API docs (Retail X-Series, Restaurant K-Series); docs-only, no account data.",
+     "sources": [
+      "https://x-series-api.lightspeedhq.com/v2026.01/reference/listoutlets",
+      "https://api-docs.lsk.lightspeed.app/"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "No diner/shopper agent channel found.",
+     "sources": []
+    },
+    "internal": {
+     "status": "community",
+     "note": "Account-level MCP only from third parties; Lightspeed's own servers are docs-only.",
+     "sources": [
+      "https://usefulapi.io/lightspeed-x-series/",
+      "https://github.com/BusyBee3333/lightspeed-mcp-2026-complete"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Lightspeed AI (Jan 2026) + opt-in agentic actions for retail (Oct 2026)",
+     "sources": [
+      "https://www.lightspeedhq.com/news/lightspeed-commerce-launches-lightspeed-ai-a-new-ai-powered-intelligence-layer-for-retail-and-hospitality/",
+      "https://www.lightspeedhq.com/news/lightspeed-ai-expands-from-insights-to-action-with-new-agentic-capabilities-for-retail/"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "In-product AI moved from insights to agentic actions (purchase orders, transfers) in Oct 2026; MCP is docs-only.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "adyen",
+   "name": "Adyen",
+   "segment": "payments",
+   "owner": "Adyen (AMS: ADYEN)",
+   "url": "https://www.adyen.com",
+   "clients": [
+    "enterprise retail",
+    "ecommerce",
+    "platforms"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "Enterprise / mid-market",
+   "scale": {
+    "figure": null,
+    "unit": "merchants",
+    "as_of": "2026-06-30",
+    "estimate": false,
+    "sources": [
+     "https://www.adyen.com/press-and-media/adyen-publishes-h1-2026-financial-results-3wjne"
+    ],
+    "display": "Undisclosed",
+    "note": "Adyen does not publish a merchant count."
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official @adyen/mcp server for Checkout and Management APIs.",
+     "sources": [
+      "https://docs.adyen.com/development-resources/mcp-server",
+      "https://www.npmjs.com/package/@adyen/mcp"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "Adyen Agentic: product-feed ingestion and agent checkout for ACP/UCP so merchants can sell through AI agents.",
+     "sources": [
+      "https://www.adyen.com/press-and-media/adyen-agentic",
+      "https://docs.adyen.com/online-payments/agentic-commerce/agent-platform"
+     ]
+    },
+    "internal": {
+     "status": "live",
+     "note": "Merchants' developers/ops use the MCP to work with payments and account settings.",
+     "sources": [
+      "https://docs.adyen.com/development-resources/mcp-server"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "note": "Payments infrastructure; no storefront chat.",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "no",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "unknown",
+     "sources": []
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Adyen Agentic, tokenization for agentic commerce",
+     "sources": [
+      "https://www.adyen.com/press-and-media/adyen-agentic",
+      "https://www.adyen.com/uplift/tokenize"
+     ]
+    }
+   },
+   "summary": "Enterprise-grade: official MCP plus protocol-agnostic agentic checkout (ACP and UCP).",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "paypal",
+   "name": "PayPal / Braintree / Venmo",
+   "segment": "payments",
+   "owner": "PayPal (NASDAQ: PYPL)",
+   "url": "https://www.paypal.com",
+   "clients": [
+    "ecommerce",
+    "retail",
+    "creators",
+    "platforms"
+   ],
+   "regions": [
+    "Global (200+ markets)"
+   ],
+   "size_focus": "Micro to enterprise",
+   "scale": {
+    "figure": 36000000,
+    "unit": "merchant accounts",
+    "as_of": "2026",
+    "estimate": true,
+    "sources": [
+     "https://www.demandsage.com/paypal-statistics/"
+    ],
+    "display": "~36M",
+    "note": "Third-party estimate; PayPal reports 440M total active accounts (consumer + merchant) at 30 Sep 2026."
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official PayPal MCP server (remote and local) from the PayPal AI toolkit.",
+     "sources": [
+      "https://developer.paypal.com/ai-tools/mcp-server"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "Agent Ready: Braintree merchants accept ChatGPT-initiated payments via ACP; WebMCP support for merchant sites.",
+     "sources": [
+      "https://developer.paypal.com/agent-ready/agentic-commerce-protocol",
+      "https://developer.paypal.com/community/blog/WebMCP_PayPal_Agent_Ready/"
+     ]
+    },
+    "internal": {
+     "status": "live",
+     "note": "MCP tools for invoices, orders, disputes, subscriptions etc. for merchants' own agents.",
+     "sources": [
+      "https://developer.paypal.com/ai-tools/mcp-server"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "unknown",
+     "sources": []
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Agent Ready / ACP with Braintree",
+     "sources": [
+      "https://developer.paypal.com/agent-ready/overview"
+     ]
+    }
+   },
+   "summary": "Full MCP coverage and agent-ready checkout, including ACP via Braintree and WebMCP for merchant sites.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "sumup",
+   "name": "SumUp",
+   "segment": "payments",
+   "owner": "SumUp (private)",
+   "url": "https://www.sumup.com",
+   "clients": [
+    "micro-merchants",
+    "retail",
+    "restaurants",
+    "services"
+   ],
+   "regions": [
+    "EU",
+    "UK",
+    "US",
+    "LATAM (~37 markets)"
+   ],
+   "size_focus": "Micro / small",
+   "scale": {
+    "figure": 4000000,
+    "unit": "merchants",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://www.sumup.com/en-us/press/core-products-announcement/"
+    ],
+    "display": "4M+"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official remote MCP at mcp.sumup.com (OAuth) and local @sumup/mcp.",
+     "sources": [
+      "https://developer.sumup.com/tools/llms/mcp-server/",
+      "https://github.com/sumup/sumup-mcp/tree/main/"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "No shopper-agent channel found.",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "Merchants' assistants access profile, transactions, customers, payouts and checkouts.",
+     "sources": [
+      "https://developer.sumup.com/tools/llms/mcp-server/"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "Setup guides for ChatGPT/Claude via MCP",
+     "sources": [
+      "https://developer.sumup.com/tools/llms/setup/"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Official merchant-side MCP for micro-merchants; little customer-facing AI.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "zettle",
+   "name": "Zettle",
+   "segment": "payments",
+   "owner": "PayPal",
+   "url": "https://www.zettle.com",
+   "clients": [
+    "micro-merchants",
+    "retail",
+    "cafés"
+   ],
+   "regions": [
+    "EU",
+    "UK",
+    "LATAM"
+   ],
+   "size_focus": "Micro / small",
+   "scale": {
+    "figure": null,
+    "unit": "merchants",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://developer.zettle.com/docs/api"
+    ],
+    "display": "Undisclosed"
+   },
+   "mcp": {
+    "native": {
+     "status": "community",
+     "note": "No official Zettle MCP; third parties (Composio, UsefulAPI) offer OAuth bridges.",
+     "sources": [
+      "https://composio.dev/toolkits/zettle",
+      "https://usefulapi.io/zettle/"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "community",
+     "note": "Community/third-party only.",
+     "sources": [
+      "https://composio.dev/toolkits/zettle"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Laggard: no first-party AI or MCP found; covered only by third-party connectors.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "sevenrooms",
+   "name": "SevenRooms",
+   "segment": "restaurant",
+   "owner": "DoorDash (since 2025)",
+   "url": "https://sevenrooms.com",
+   "clients": [
+    "restaurants",
+    "hotel F&B",
+    "nightlife"
+   ],
+   "regions": [
+    "Global (US, UK, EU, APAC, ME)"
+   ],
+   "size_focus": "Mid-market to enterprise hospitality",
+   "scale": {
+    "figure": 15000,
+    "unit": "venues",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://sevenrooms.com/llms.txt"
+    ],
+    "display": "15k+",
+    "note": "13,000+ at DoorDash acquisition (Jun 2025)."
+   },
+   "mcp": {
+    "native": {
+     "status": "community",
+     "note": "No official MCP; API is partner-gated. Unofficial MCP bridges exist.",
+     "sources": [
+      "https://github.com/cotlet-connect/sevenrooms-mcp",
+      "https://api-docs.sevenrooms.com/"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "No ChatGPT/agent booking channel found.",
+     "sources": []
+    },
+    "internal": {
+     "status": "community",
+     "note": "Community-only.",
+     "sources": [
+      "https://github.com/cotlet-connect/sevenrooms-mcp"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "SevenRooms AI guest-intelligence tools",
+     "sources": [
+      "https://sevenrooms.com/press/guest-intelligence-tools-launch/"
+     ]
+    },
+    "voice": {
+     "value": "yes",
+     "name": "SevenRooms Voice AI (ElevenLabs), 600+ venues, 400k+ calls",
+     "sources": [
+      "https://elevenlabs.io/blog/sevenrooms"
+     ]
+    },
+    "content": {
+     "value": "yes",
+     "name": "AI campaigns and review responses (via DashOS)",
+     "sources": [
+      "https://about.doordash.com/en-us/news/dashos"
+     ]
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "AI-heavy on the operator side (voice, guest intelligence, marketing) but no MCP or agent booking channel.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "inline",
+   "name": "inline",
+   "segment": "restaurant",
+   "owner": "inline (private, Taiwan)",
+   "url": "https://inline.app",
+   "clients": [
+    "restaurants"
+   ],
+   "regions": [
+    "TW",
+    "HK",
+    "JP",
+    "SG",
+    "TH",
+    "MY (APAC)"
+   ],
+   "size_focus": "Independents to groups",
+   "scale": {
+    "figure": 11000,
+    "unit": "restaurants",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://www.technice.com.tw/issues/ai/179856/"
+    ],
+    "display": "11k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "No MCP server found.",
+     "sources": []
+    },
+    "client": {
+     "status": "none",
+     "note": "Diner AI runs in inline's own LINE bot / ai.inline.app rather than via MCP or third-party agents.",
+     "sources": [
+      "https://www.technice.com.tw/issues/ai/179856/"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "inline AI assistant on LINE and ai.inline.app: finds open tables and books",
+     "sources": [
+      "https://www.technice.com.tw/issues/ai/179856/",
+      "https://intercom.help/inlinetocustomer/zh-TW/articles/11711042-%E5%A6%82%E4%BD%95%E9%80%8F%E9%81%8E-inline-ai-%E6%90%9C%E5%B0%8B%E5%8F%AF%E8%A8%82%E4%BD%8D%E9%A4%90%E5%BB%B3"
+     ]
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "yes",
+     "name": "AI voice reservations with LINE / Taiwan Mobile, writing into inline",
+     "sources": [
+      "https://tw.linebiz.com/column/ai-reservation-restoshift-2025/"
+     ]
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Conversational booking in the inline AI assistant",
+     "sources": [
+      "https://www.technice.com.tw/issues/ai/179856/"
+     ]
+    }
+   },
+   "summary": "APAC leader in conversational booking: diners book via an AI on LINE and by AI phone, but no MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "tabsquare",
+   "name": "TabSquare",
+   "segment": "restaurant",
+   "owner": "TabSquare.ai (private, Singapore)",
+   "url": "https://tabsquare.ai",
+   "clients": [
+    "restaurants",
+    "QSR",
+    "food courts"
+   ],
+   "regions": [
+    "SG",
+    "MY",
+    "ID",
+    "TH",
+    "AU",
+    "HK (APAC)"
+   ],
+   "size_focus": "Independents to chains",
+   "scale": {
+    "figure": 7000,
+    "unit": "restaurants & brands",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://tabsquare.ai/"
+    ],
+    "display": "7k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "No MCP found.",
+     "sources": []
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "note": "QR/kiosk ordering, not a chatbot.",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "AIDEN AI recommendation/upsell engine in QR & kiosk menus",
+     "sources": [
+      "https://tabsquare.ai/"
+     ]
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Uses AI for menu personalisation and upsell at the table, not for agents or MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "opentable",
+   "name": "OpenTable",
+   "segment": "restaurant",
+   "owner": "Booking Holdings (NASDAQ: BKNG)",
+   "url": "https://www.opentable.com",
+   "clients": [
+    "restaurants"
+   ],
+   "regions": [
+    "US",
+    "UK",
+    "CA",
+    "DE",
+    "JP",
+    "AU",
+    "MX",
+    "IE"
+   ],
+   "size_focus": "Independents to groups",
+   "scale": {
+    "figure": 70000,
+    "unit": "restaurants",
+    "as_of": "2026-08",
+    "estimate": false,
+    "sources": [
+     "https://www.linkedin.com/posts/opentable_opentable-is-now-part-of-openais-newest-activity-7492603671185137665-uxPP"
+    ],
+    "display": "70k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "partner",
+     "note": "Runs a partner MCP server behind its ChatGPT app; no public endpoint, and third-party OpenTable MCPs aren't sanctioned.",
+     "sources": [
+      "https://developers.openai.com/plugins/guides/restaurant-reservation-conversion-spec",
+      "https://www.usecarly.com/blog/opentable-ai/"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "Part of ChatGPT's restaurant-reservation experience (Aug 2026): discover, check availability and book across 70k+ restaurants.",
+     "sources": [
+      "https://www.linkedin.com/posts/opentable_opentable-is-now-part-of-openais-newest-activity-7492603671185137665-uxPP"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "No operator MCP; API needs an approved partner agreement.",
+     "sources": [
+      "https://docs.opentable.com/"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "AI Concierge on restaurant profiles",
+     "sources": [
+      "https://www.opentable.com/restaurant-solutions/resources/meet-concierge-your-new-ai-powered-booking-advantage/"
+     ]
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "AI tools in the restaurant platform",
+     "sources": [
+      "https://www.opentable.com/restaurant-solutions/resources/opentable-ai-tools-support-restaurants/"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT",
+     "sources": [
+      "https://www.linkedin.com/posts/opentable_opentable-is-now-part-of-openais-newest-activity-7492603671185137665-uxPP"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Book a table inside ChatGPT",
+     "sources": [
+      "https://developers.openai.com/plugins/guides/restaurant-reservation-conversion-spec"
+     ]
+    }
+   },
+   "summary": "Diner-side AI leader: AI Concierge on profiles and live booking in ChatGPT; nothing for operators via MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "resy",
+   "name": "Resy (incl. Tock)",
+   "segment": "restaurant",
+   "owner": "American Express",
+   "url": "https://resy.com",
+   "clients": [
+    "restaurants",
+    "wineries",
+    "experiences"
+   ],
+   "regions": [
+    "US",
+    "UK",
+    "AU",
+    "EU"
+   ],
+   "size_focus": "Independents to premium groups",
+   "scale": {
+    "figure": 25000,
+    "unit": "venues (Resy + Tock)",
+    "as_of": "2026-08",
+    "estimate": false,
+    "sources": [
+     "https://blog.resy.com/newsroom/resy-welcomes-tock-restaurants-wineries-experiences/"
+    ],
+    "display": "25k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "partner",
+     "note": "First-party app inside ChatGPT; no public MCP endpoint.",
+     "sources": [
+      "https://blog.resy.com/newsroom/resy-launches-reservations-in-chatgpt/"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "US Resy restaurants bookable in ChatGPT with live availability (Aug 2026).",
+     "sources": [
+      "https://blog.resy.com/newsroom/resy-launches-reservations-in-chatgpt/"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "beta",
+     "name": "Amex Dining Companion (limited beta in Amex app)",
+     "sources": [
+      "https://americanexpress.io/harnessing-gen-ai-to-power-restaurant-recommendations/"
+     ]
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT (Claude in progress per Resy)",
+     "sources": [
+      "https://blog.resy.com/newsroom/resy-launches-reservations-in-chatgpt/",
+      "https://resy.com/join/resources/ai-restaurant-search/"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Booking in ChatGPT",
+     "sources": [
+      "https://blog.resy.com/newsroom/resy-launches-reservations-in-chatgpt/"
+     ]
+    }
+   },
+   "summary": "Bookable in ChatGPT since Aug 2026; Tock venues folded into Resy.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "thefork",
+   "name": "TheFork",
+   "segment": "restaurant",
+   "owner": "American Express (acquired Nov 2026; formerly Tripadvisor)",
+   "url": "https://www.thefork.com",
+   "clients": [
+    "restaurants"
+   ],
+   "regions": [
+    "FR",
+    "IT",
+    "ES",
+    "PT",
+    "NL",
+    "BE",
+    "CH",
+    "SE",
+    "UK +5 (Europe)"
+   ],
+   "size_focus": "Independents",
+   "scale": {
+    "figure": 55000,
+    "unit": "partner restaurants",
+    "as_of": "2026-11",
+    "estimate": false,
+    "sources": [
+     "https://www.careers.thefork.com/about"
+    ],
+    "display": "55k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "partner",
+     "note": "ChatGPT app (OpenAI DevDay 2025 launch partner); no public MCP endpoint.",
+     "sources": [
+      "https://forbes.es/economia/849255/thefork-apuesta-por-la-ia-para-hacer-reservas-en-restaurantes-en-espana-a-traves-de-chatgpt/"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "TheFork for ChatGPT live across its European markets since Dec 2025.",
+     "sources": [
+      "https://forbes.es/economia/849255/thefork-apuesta-por-la-ia-para-hacer-reservas-en-restaurantes-en-espana-a-traves-de-chatgpt/"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "partner",
+     "name": "Automatic call assistant in TheFork Manager; HeyMaria / Bookline AI voice integrations",
+     "sources": [
+      "https://www.theforkmanager.com/en/restaurant-software-price",
+      "https://www.theforkmanager.com/de/blog/integration-heymaria-telefon-reservierungen"
+     ]
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT",
+     "sources": [
+      "https://forbes.es/economia/849255/thefork-apuesta-por-la-ia-para-hacer-reservas-en-restaurantes-en-espana-a-traves-de-chatgpt/"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Booking in ChatGPT",
+     "sources": [
+      "https://forbes.es/economia/849255/thefork-apuesta-por-la-ia-para-hacer-reservas-en-restaurantes-en-espana-a-traves-de-chatgpt/"
+     ]
+    }
+   },
+   "summary": "Europe's first restaurant app in ChatGPT; now owned by American Express alongside Resy.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "chope",
+   "name": "Chope",
+   "segment": "restaurant",
+   "owner": "Grab (since 2024)",
+   "url": "https://www.chope.co",
+   "clients": [
+    "restaurants"
+   ],
+   "regions": [
+    "SG",
+    "HK",
+    "TH",
+    "ID",
+    "MY"
+   ],
+   "size_focus": "Independents to groups",
+   "scale": {
+    "figure": 13000,
+    "unit": "restaurants listed",
+    "as_of": "2026-11",
+    "estimate": false,
+    "sources": [
+     "https://benvo.io/compare/chope"
+    ],
+    "display": "13k+",
+    "note": "Chope's own claim, cited by a competitor comparison page; restaurant tools now sold as Grab DineOut."
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "client": {
+     "status": "none",
+     "note": "Integrated with Grab app; no MCP/agent channel found.",
+     "sources": [
+      "https://help.grab.com/merchant/en-sg/40001223-How-to-integrate-third-party-booking-platforms-with-Chope-and-Grab"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "yes",
+     "name": "ChopeVoice automated voice reservations",
+     "sources": [
+      "https://help.grab.com/merchant/en-sg/40001320-What-is-ChopeVoice"
+     ]
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "AI phone reservations (ChopeVoice) inside the Grab ecosystem; no MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "eatigo",
+   "name": "Eatigo",
+   "segment": "restaurant",
+   "owner": "FUNNOW Group",
+   "url": "https://eatigo.com",
+   "clients": [
+    "restaurants"
+   ],
+   "regions": [
+    "TH",
+    "SG",
+    "MY",
+    "HK",
+    "PH"
+   ],
+   "size_focus": "Independents",
+   "scale": {
+    "figure": 6000,
+    "unit": "restaurants",
+    "as_of": "2026-07",
+    "estimate": true,
+    "sources": [
+     "https://willitsurvive.net/c/eatigo/"
+    ],
+    "display": "~6k",
+    "note": "Third-party estimate."
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "client": {
+     "status": "unknown",
+     "note": "FUNNOW says it is AI-first with a ChatGPT presence; Eatigo-specific agent booking not confirmed.",
+     "sources": [
+      "https://www.linkedin.com/posts/funnow_today-funnow-group-takes-a-defining-step-activity-7490720792133967872-mUiR"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "AI recommendation engine (CleverTap)",
+     "sources": [
+      "https://clevertap.com/case-study/how-eatigo-boosted-reservations/"
+     ]
+    },
+    "llm_apps": {
+     "value": "unknown",
+     "sources": []
+    },
+    "agentic": {
+     "value": "unknown",
+     "sources": []
+    }
+   },
+   "summary": "Uses AI personalisation for discovery; agent channel unconfirmed.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "tablecheck",
+   "name": "TableCheck",
+   "segment": "restaurant",
+   "owner": "TableCheck (private, Japan)",
+   "url": "https://www.tablecheck.com",
+   "clients": [
+    "restaurants",
+    "hotels"
+   ],
+   "regions": [
+    "JP",
+    "SG",
+    "HK",
+    "UK",
+    "US (40+ countries)"
+   ],
+   "size_focus": "Premium / hotel groups",
+   "scale": {
+    "figure": 15000,
+    "unit": "restaurants & venues",
+    "as_of": "2026-11",
+    "estimate": false,
+    "sources": [
+     "https://www.tablecheck.com/ja/join/about-us/press/15Kshops/"
+    ],
+    "display": "15k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "beta",
+     "note": "'MCP for Merchants v1' documented; under development, access by request (mcp_merchant scope).",
+     "sources": [
+      "https://tablecheck.atlassian.net/wiki/spaces/API/pages/4846682134/MCP+for+Merchants+v1"
+     ]
+    },
+    "client": {
+     "status": "unknown",
+     "note": "Some venues advertise 'ask an AI, go straight to booking' pages; no official diner MCP confirmed.",
+     "sources": [
+      "https://sushi-tanji.com/en/ai-agents/"
+     ]
+    },
+    "internal": {
+     "status": "beta",
+     "note": "Operators connect ChatGPT/Claude to venue, reservation, guest, loyalty and POS data.",
+     "sources": [
+      "https://tablecheck.atlassian.net/wiki/spaces/API/pages/4846682134/MCP+for+Merchants+v1"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "beta",
+     "name": "ChatGPT/Claude via merchant MCP",
+     "sources": [
+      "https://tablecheck.atlassian.net/wiki/spaces/API/pages/4846682134/MCP+for+Merchants+v1"
+     ]
+    },
+    "agentic": {
+     "value": "unknown",
+     "sources": []
+    }
+   },
+   "summary": "Rare reservation platform with an operator-side MCP (beta).",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "quandoo",
+   "name": "Quandoo",
+   "segment": "restaurant",
+   "owner": "Recruit Holdings",
+   "url": "https://www.quandoo.com",
+   "clients": [
+    "restaurants"
+   ],
+   "regions": [
+    "DE",
+    "AT",
+    "UK",
+    "IT",
+    "AU",
+    "SG"
+   ],
+   "size_focus": "Independents",
+   "scale": {
+    "figure": null,
+    "unit": "restaurants",
+    "as_of": "2026-10",
+    "estimate": false,
+    "sources": [
+     "https://restaurantbookingsystem.com/compare/quandoo-alternatives/"
+    ],
+    "display": "Shutting down"
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "sources": []
+    },
+    "assistant": {
+     "value": "no",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "no",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Consumer bookings ended 1 Oct 2026; platform goes offline 31 Dec 2026.",
+   "last_checked": "2026-12-05",
+   "status_note": "Shutting down: consumer bookings ended 1 Oct 2026; fully offline by 31 Dec 2026 (per third-party reports)."
+  },
+  {
+   "id": "doordash",
+   "name": "DoorDash (incl. Storefront)",
+   "segment": "ordering",
+   "owner": "DoorDash (NASDAQ: DASH)",
+   "url": "https://merchants.doordash.com",
+   "clients": [
+    "restaurants",
+    "grocery",
+    "retail"
+   ],
+   "regions": [
+    "US",
+    "CA",
+    "AU",
+    "NZ",
+    "JP",
+    "EU (via Wolt)"
+   ],
+   "size_focus": "Independents to enterprise",
+   "scale": {
+    "figure": 600000,
+    "unit": "merchant partners",
+    "as_of": "2025-12",
+    "estimate": false,
+    "sources": [
+     "https://about.doordash.com/en-us/news/2025-eir"
+    ],
+    "display": "600k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "beta",
+     "note": "DoorDash MCP: private beta, corporate-only; agents search restaurants, build carts and place orders.",
+     "sources": [
+      "https://developer.doordash.com/en-US/docs/mcp/overview/about_mcp/"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "DoorDash app in ChatGPT (grocery carts and checkout), with MCP ordering in private beta.",
+     "sources": [
+      "https://about.doordash.com/en-us/news/openai",
+      "https://developer.doordash.com/en-US/docs/mcp/overview/about_mcp/"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "Merchant-side AI is the in-portal DoorDash Assistant, not MCP.",
+     "sources": [
+      "https://help.doordash.com/en-us/merchants/article/doordash-assistant-faqs"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "DoorDash Assistant in Merchant Portal",
+     "sources": [
+      "https://help.doordash.com/en-us/merchants/article/doordash-assistant-faqs"
+     ]
+    },
+    "voice": {
+     "value": "yes",
+     "name": "SevenRooms Voice AI within DashOS",
+     "sources": [
+      "https://about.doordash.com/en-us/news/dashos"
+     ]
+    },
+    "content": {
+     "value": "yes",
+     "name": "SevenRooms AI campaigns / review responses in DashOS",
+     "sources": [
+      "https://about.doordash.com/en-us/news/dashos"
+     ]
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT",
+     "sources": [
+      "https://about.doordash.com/en-us/news/openai"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Checkout inside ChatGPT",
+     "sources": [
+      "https://about.doordash.com/en-us/news/openai"
+     ]
+    }
+   },
+   "summary": "Covers both sides: ChatGPT ordering for consumers plus a merchant AI assistant, voice AI and AI marketing via SevenRooms.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "ubereats",
+   "name": "Uber Eats",
+   "segment": "ordering",
+   "owner": "Uber (NYSE: UBER)",
+   "url": "https://merchants.ubereats.com",
+   "clients": [
+    "restaurants",
+    "grocery",
+    "retail"
+   ],
+   "regions": [
+    "Global (~30 countries)"
+   ],
+   "size_focus": "Independents to enterprise",
+   "scale": {
+    "figure": 1500000,
+    "unit": "active merchant partners",
+    "as_of": "2025",
+    "estimate": false,
+    "sources": [
+     "https://merchants.ubereats.com/us/en/resources/community/merchant-impact/"
+    ],
+    "display": "1.5M+"
+   },
+   "mcp": {
+    "native": {
+     "status": "partner",
+     "note": "Consumer integration inside ChatGPT; no public MCP.",
+     "sources": [
+      "https://help.uber.com/ubereats/restaurants/article/chatgpt-integration-for-eaters?nodeId=7e56650b-9482-4a55-a560-1902ba2dd70e"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "US users browse restaurants and menus in ChatGPT; checkout happens in the Uber Eats app.",
+     "sources": [
+      "https://help.uber.com/ubereats/restaurants/article/chatgpt-integration-for-eaters?nodeId=7e56650b-9482-4a55-a560-1902ba2dd70e"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Merchant AI Assistant in Uber Eats Manager",
+     "sources": [
+      "https://merchants.ubereats.com/us/en/resources/articles/product-highlights/meaningful-insights/"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "AI menu descriptions, photo enhancement, review summaries",
+     "sources": [
+      "https://www.uber.com/us/en/newsroom/merchant-product/"
+     ]
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT",
+     "sources": [
+      "https://help.uber.com/ubereats/restaurants/article/chatgpt-integration-for-eaters?nodeId=7e56650b-9482-4a55-a560-1902ba2dd70e"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "note": "Checkout hands off to the app.",
+     "sources": []
+    }
+   },
+   "summary": "Generative tools for merchants plus ChatGPT discovery; ordering still completes in-app.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "grubhub",
+   "name": "Grubhub",
+   "segment": "ordering",
+   "owner": "Wonder",
+   "url": "https://get.grubhub.com",
+   "clients": [
+    "restaurants"
+   ],
+   "regions": [
+    "US"
+   ],
+   "size_focus": "Independents to chains",
+   "scale": {
+    "figure": 415000,
+    "unit": "restaurants",
+    "as_of": "2026-06",
+    "estimate": false,
+    "sources": [
+     "https://www.fastcasual.com/news/wonder-owned-grubhub-launches-chatgpt-ordering-integration/"
+    ],
+    "display": "415k"
+   },
+   "mcp": {
+    "native": {
+     "status": "partner",
+     "note": "ChatGPT integration; no public MCP.",
+     "sources": [
+      "https://www.fastcasual.com/news/wonder-owned-grubhub-launches-chatgpt-ordering-integration/"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "Diners discover restaurants and menu items in ChatGPT, then complete on Grubhub (Jun 2026).",
+     "sources": [
+      "https://www.fastcasual.com/news/wonder-owned-grubhub-launches-chatgpt-ordering-integration/"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT",
+     "sources": [
+      "https://www.fastcasual.com/news/wonder-owned-grubhub-launches-chatgpt-ordering-integration/"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "note": "Redirects to Grubhub to order.",
+     "sources": []
+    }
+   },
+   "summary": "Live in ChatGPT for discovery across its whole network since Jun 2026.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "deliveroo",
+   "name": "Deliveroo",
+   "segment": "ordering",
+   "owner": "DoorDash (since 2025)",
+   "url": "https://deliveroo.co.uk",
+   "clients": [
+    "restaurants",
+    "grocery"
+   ],
+   "regions": [
+    "UK",
+    "IE",
+    "FR",
+    "IT",
+    "BE",
+    "UAE",
+    "KW",
+    "QA",
+    "SG",
+    "HK"
+   ],
+   "size_focus": "Independents to chains",
+   "scale": {
+    "figure": 176000,
+    "unit": "business partners",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://elevenlabs.io/blog/deliveroo"
+    ],
+    "display": "176k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "client": {
+     "status": "none",
+     "note": "No Deliveroo ChatGPT app as of Nov 2026 (DoorDash's is US-only).",
+     "sources": [
+      "https://usenordo.com/guides/compare/nordo-vs-deliveroo"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "note": "Uses ElevenLabs voice agents to call restaurants for ops checks, not to answer diners.",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Uses AI voice internally (restaurant status checks) but no merchant MCP or agent channel.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "grab",
+   "name": "GrabFood / GrabMerchant",
+   "segment": "ordering",
+   "owner": "Grab (NASDAQ: GRAB)",
+   "url": "https://www.grab.com/merchant",
+   "clients": [
+    "restaurants",
+    "grocery",
+    "retail"
+   ],
+   "regions": [
+    "SG",
+    "MY",
+    "ID",
+    "TH",
+    "VN",
+    "PH",
+    "KH",
+    "MM"
+   ],
+   "size_focus": "Hawkers to chains",
+   "scale": {
+    "figure": null,
+    "unit": "merchant-partners",
+    "as_of": "2026-06",
+    "estimate": false,
+    "sources": [
+     "https://www.sleepwellinvestments.com/p/grab-q22026-business-update-preparing-av"
+    ],
+    "display": "Undisclosed",
+    "note": "Grab reports ~6M driver + merchant partners combined; no merchant-only figure."
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "Grab's agent platform supports remote MCP internally; no public merchant MCP.",
+     "sources": [
+      "https://engineering.grab.com/how-grab-builds-and-runs-ai-agents-at-scale"
+     ]
+    },
+    "client": {
+     "status": "unknown",
+     "note": "No Grab ChatGPT/agent ordering channel or diner MCP found; Grab's agent platform is internal.",
+     "sources": []
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "GrabMerchant Assistant (Claude-powered, multilingual)",
+     "sources": [
+      "https://help.grab.com/merchant/en-my/35433807969817-About-the-GrabMerchant-Assistant",
+      "https://claude.com/customers/grab"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "Menu/photo and promotion suggestions via the assistant",
+     "sources": [
+      "https://claude.com/customers/grab"
+     ]
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "unknown",
+     "sources": []
+    }
+   },
+   "summary": "SEA's biggest merchant AI assistant (Claude-powered, local languages); no public MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "owner",
+   "name": "Owner.com",
+   "segment": "ordering",
+   "owner": "Owner (private)",
+   "url": "https://www.owner.com",
+   "clients": [
+    "independent restaurants"
+   ],
+   "regions": [
+    "US"
+   ],
+   "size_focus": "Independents",
+   "scale": {
+    "figure": 10000,
+    "unit": "restaurants",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://www.nvc.vc/stories/owner"
+    ],
+    "display": "10k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "yes",
+     "name": "AI Phone Ordering",
+     "sources": [
+      "https://www.owner.com/ai-phone-ordering"
+     ]
+    },
+    "content": {
+     "value": "yes",
+     "name": "AI-built websites and automated marketing",
+     "sources": [
+      "https://www.saastr.com/owner-com-did-an-ai-rebuild-to-accelerate-past-100m-arr-6-lessons-and-what-it-costs-to-apply-them/"
+     ]
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "AI-native direct-ordering stack (AI phone ordering, AI marketing) for independents.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "chownow",
+   "name": "ChowNow",
+   "segment": "ordering",
+   "owner": "ChowNow (private)",
+   "url": "https://get.chownow.com",
+   "clients": [
+    "independent restaurants"
+   ],
+   "regions": [
+    "US"
+   ],
+   "size_focus": "Independents",
+   "scale": {
+    "figure": 22000,
+    "unit": "restaurant partners",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://get.chownow.com/about/"
+    ],
+    "display": "22k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "announced",
+     "name": "Broader AI layer teased for Q4 2026",
+     "sources": [
+      "https://hospitalitytechnews.com/article/chownow-adds-sms-catering-and-qr-ordering-for-independents"
+     ]
+    },
+    "voice": {
+     "value": "partner",
+     "name": "SoundHound Smart Answering texts callers an order link",
+     "sources": [
+      "https://www.soundhound.com/newsroom/soundhound-joins-forces-with-chownow-to-ensure-restaurants-never-miss-a-call"
+     ]
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Voice via SoundHound partnership; native AI layer only teased.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "olo",
+   "name": "Olo",
+   "segment": "ordering",
+   "owner": "Thoma Bravo (taken private 2025)",
+   "url": "https://www.olo.com",
+   "clients": [
+    "restaurant chains"
+   ],
+   "regions": [
+    "US"
+   ],
+   "size_focus": "Enterprise chains",
+   "scale": {
+    "figure": 90000,
+    "unit": "locations (800+ brands)",
+    "as_of": "2026",
+    "estimate": true,
+    "sources": [
+     "https://www.posatlas.com/vendors/olo"
+    ],
+    "display": "~90k",
+    "note": "Third-party compilation of Olo's figures."
+   },
+   "mcp": {
+    "native": {
+     "status": "beta",
+     "note": "Limited-release guest MCP at mcp.olo.com for select direct partners.",
+     "sources": [
+      "https://ologuesthelp.zendesk.com/hc/en-us/articles/56370532130459-How-to-connect-an-AI-assistant-to-Olo"
+     ]
+    },
+    "client": {
+     "status": "beta",
+     "note": "Guests' AI assistants search Olo brands, view menus and place pickup/delivery orders.",
+     "sources": [
+      "https://ologuesthelp.zendesk.com/hc/en-us/articles/56370532130459-How-to-connect-an-AI-assistant-to-Olo"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "beta",
+     "name": "Connect ChatGPT/Claude to Olo",
+     "sources": [
+      "https://ologuesthelp.zendesk.com/hc/en-us/articles/56370532130459-How-to-connect-an-AI-assistant-to-Olo"
+     ]
+    },
+    "agentic": {
+     "value": "beta",
+     "name": "Order placement through MCP",
+     "sources": [
+      "https://ologuesthelp.zendesk.com/hc/en-us/articles/56370532130459-How-to-connect-an-AI-assistant-to-Olo"
+     ]
+    }
+   },
+   "summary": "One of the few restaurant platforms with a guest-facing MCP that actually places orders (limited release).",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "shopify",
+   "name": "Shopify",
+   "segment": "web",
+   "owner": "Shopify (NASDAQ: SHOP)",
+   "url": "https://www.shopify.com",
+   "clients": [
+    "ecommerce",
+    "retail (POS)",
+    "creators",
+    "B2B"
+   ],
+   "regions": [
+    "Global (175+ countries)"
+   ],
+   "size_focus": "Micro to enterprise",
+   "scale": {
+    "figure": null,
+    "unit": "merchants",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://shopifyinvestors.gcs-web.com/static-files/70766772-a69c-4361-9d43-ce4729f27a96"
+    ],
+    "display": "Millions",
+    "note": "Shopify says 'millions of merchants'; third-party estimates ~5.5M are not company-reported.",
+    "tier_override": "t4"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "UCP-shaped MCP on every store (/api/ucp/mcp): catalog, cart, checkout, orders; Shop MCP; Customer Accounts MCP; Dev MCP.",
+     "sources": [
+      "https://shopify.dev/docs/apps/build/storefront-mcp",
+      "https://shopify.dev/docs/agents/carts-and-checkout/checkout-mcp"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "Universal Commerce Protocol (co-developed with Google) self-serve for any agent developer since Spring '26.",
+     "sources": [
+      "https://www.shopify.com/news/spring-26-edition-dev",
+      "https://shopify.dev/docs/agents/profiles"
+     ]
+    },
+    "internal": {
+     "status": "live",
+     "note": "Dev MCP for builders; merchants run the store through Sidekick, which apps extend via Sidekick App Extensions.",
+     "sources": [
+      "https://shopify.dev/docs/apps/build/devmcp",
+      "https://shopify.dev/docs/apps/build/ai"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "Shopify Inbox agent (AI store chat, can add to cart)",
+     "sources": [
+      "https://help.shopify.com/en/manual/inbox/assigning-your-ai-staff-member"
+     ]
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Sidekick (weekly active shops up 4x YoY in Q1 2026)",
+     "sources": [
+      "https://www.shopify.com/news/spring-26-edition-dev"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "Shopify Magic / AI-powered tools",
+     "sources": [
+      "https://help.shopify.com/en/manual/ai-powered-tools"
+     ]
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "UCP agents across AI surfaces (Catalog API)",
+     "sources": [
+      "https://www.shopify.com/news/spring-26-edition-dev"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Checkout MCP / UCP checkout",
+     "sources": [
+      "https://shopify.dev/docs/agents/carts-and-checkout/checkout-mcp"
+     ]
+    }
+   },
+   "summary": "The benchmark: per-store UCP MCP for shopper agents, an AI store chat, and Sidekick for merchants.",
+   "last_checked": "2026-12-05",
+   "also_in": [
+    "payments"
+   ]
+  },
+  {
+   "id": "wix",
+   "name": "Wix",
+   "segment": "web",
+   "owner": "Wix.com (NASDAQ: WIX)",
+   "url": "https://www.wix.com",
+   "clients": [
+    "SMB websites",
+    "ecommerce",
+    "services/bookings",
+    "restaurants"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "Micro to agencies",
+   "scale": {
+    "figure": 6100000,
+    "unit": "premium subscriptions",
+    "as_of": "2025-12-31",
+    "estimate": false,
+    "sources": [
+     "https://stockanalysis.com/stocks/wix/financials/metrics/"
+    ],
+    "display": "6.1M",
+    "note": "323M registered users incl. Base44 at 30 Sep 2026."
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official Wix MCP (mcp.wix.com) for building and managing sites and business apps.",
+     "sources": [
+      "https://www.wix.com/studio/developers/mcp-server"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "Every Wix site exposes its own MCP (<site>/_api/mcp) so visitors' agents can get details, browse, book services and start checkout.",
+     "sources": [
+      "https://dev.wix.com/docs/overview/ai-the-wix-platform/about-the-wix-site-mcp"
+     ]
+    },
+    "internal": {
+     "status": "live",
+     "note": "Owners manage eCommerce, Bookings, CRM etc. from Claude/Cursor through the Wix MCP.",
+     "sources": [
+      "https://www.wix.com/studio/developers/mcp-server"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "Wix Smart Chat (AI replies; replaced AI Site Chat in 2026)",
+     "sources": [
+      "https://support.wix.com/en/article/wix-smart-chat-adding-and-setting-up-the-smart-chat"
+     ]
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Astro business assistant; Symphony agents",
+     "sources": [
+      "https://www.wix.com/press-room/home/post/wix-launches-astro-an-ai-powered-assistant-for-site-and-business-management",
+      "https://www.wix.com/symphony"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "Wix Harmony / Aria AI site builder",
+     "sources": [
+      "https://www.wix.com/blog/wix-harmony-for-small-business-owners"
+     ]
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "Works with Claude, Cursor and other MCP clients",
+     "sources": [
+      "https://www.wix.com/studio/developers/mcp-server"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Site MCP books services and starts purchases",
+     "sources": [
+      "https://dev.wix.com/docs/overview/ai-the-wix-platform/about-the-wix-site-mcp"
+     ]
+    }
+   },
+   "summary": "Most complete MCP story among site builders: one MCP for owners and a built-in MCP on every site for visitors' agents.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "squarespace",
+   "name": "Squarespace",
+   "segment": "web",
+   "owner": "Permira (taken private Oct 2024)",
+   "url": "https://www.squarespace.com",
+   "clients": [
+    "SMB websites",
+    "ecommerce",
+    "creators",
+    "services"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "Micro / small",
+   "scale": {
+    "figure": 5195000,
+    "unit": "unique subscriptions",
+    "as_of": "2024-06-30",
+    "estimate": false,
+    "sources": [
+     "https://www.prnewswire.com/news-releases/squarespace-announces-second-quarter-2024-financial-results-302212968.html"
+    ],
+    "display": "5.2M",
+    "note": "Last official figure before going private; no newer disclosure."
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Remote MCP at mcp.squarespace.com: Domains tools for anyone; Commerce tools (contacts, products, orders) after sign-in.",
+     "sources": [
+      "https://developers.squarespace.com/mcp/overview"
+     ]
+    },
+    "client": {
+     "status": "announced",
+     "note": "Endorsed Stripe's Agentic Commerce Protocol (Jan 2026); no shopper-agent checkout on Squarespace stores found yet.",
+     "sources": [
+      "https://stripe.com/blog/three-agentic-commerce-trends-nrf-2026"
+     ]
+    },
+    "internal": {
+     "status": "live",
+     "note": "Store admins manage contacts/products and read orders from Claude and ChatGPT.",
+     "sources": [
+      "https://developers.squarespace.com/mcp/connect-a-client",
+      "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "note": "No built-in visitor chatbot found; third-party widgets via code injection. Its scheduling product Acuity has one (see Acuity).",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Squarespace AI / Blueprint AI",
+     "sources": [
+      "https://support.squarespace.com/hc/en-us/articles/16282290976013-Using-Squarespace-AI"
+     ]
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "Blueprint AI Builder generates text, images and styling",
+     "sources": [
+      "https://support.squarespace.com/hc/en-us/articles/16282290976013-Using-Squarespace-AI"
+     ]
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "Squarespace GPT in ChatGPT; built into Gemini; Claude connector",
+     "sources": [
+      "https://www.squarespace.com/blog/squarespace-gpt-ai-website-builder",
+      "https://developers.squarespace.com/mcp/connect-a-client"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Official MCP for owners and an AI site builder, but no native visitor chatbot on Squarespace sites (Acuity has one).",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "godaddy",
+   "name": "GoDaddy (Airo)",
+   "segment": "web",
+   "owner": "GoDaddy (NYSE: GDDY)",
+   "url": "https://www.godaddy.com",
+   "clients": [
+    "micro-businesses",
+    "domains",
+    "websites",
+    "ecommerce"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "Micro / small",
+   "scale": {
+    "figure": 20500000,
+    "unit": "customers",
+    "as_of": "2026-09-30",
+    "estimate": false,
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/1609711/000160971126000117/gddyex991-20260930xq3earni.htm"
+    ],
+    "display": "20.5M"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "GoDaddy MCP at mcp.godaddy.com: domains, shopping, email, store tools; v7.0.2 added OAuth and 61 tools (30 Nov 2026).",
+     "sources": [
+      "https://developer.godaddy.com/en/docs/api-users/mcp",
+      "https://developer.godaddy.com/en/docs/api-users/changelog/godaddy-mcp-7-0-2"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "Agent Name Service (ANS) gives agents verifiable identity, but no shopper-agent checkout channel found.",
+     "sources": [
+      "https://aboutus.godaddy.net/newsroom/news-releases/press-release-details/2026/GoDaddy-and-LegalZoom-Partner-to-Support-Open-Agentic-Web/default.aspx"
+     ]
+    },
+    "internal": {
+     "status": "live",
+     "note": "Owners manage domains, email and stores via MCP.",
+     "sources": [
+      "https://developer.godaddy.com/en/docs/api-users/mcp"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "Airo Inbox AI agent answers site visitors",
+     "sources": [
+      "https://airo-builder.godaddy.com/discover/learn/airo-inbox-website-chat-contact-forms"
+     ]
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Airo agentic platform",
+     "sources": [
+      "https://www.prnewswire.com/news-releases/godaddy-accelerates-airoai-momentum-with-new-ai-agents-for-small-business-growth-302625778.html"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "Airo AI Builder",
+     "sources": [
+      "https://www.godaddy.com/ai-for-small-businesses"
+     ]
+    },
+    "llm_apps": {
+     "value": "unknown",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Largest SMB base here, with Airo agents, a visitor chatbot and a fast-moving official MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "bigcommerce",
+   "name": "BigCommerce",
+   "segment": "web",
+   "owner": "Commerce.com (NASDAQ: CMRC)",
+   "url": "https://www.bigcommerce.com",
+   "clients": [
+    "ecommerce",
+    "B2B"
+   ],
+   "regions": [
+    "Global (US-led)"
+   ],
+   "size_focus": "Mid-market / B2B",
+   "scale": {
+    "figure": 36740,
+    "unit": "live stores",
+    "as_of": "2026-Q2",
+    "estimate": true,
+    "sources": [
+     "https://elogic.co/blog/what-is-bigcommerce/"
+    ],
+    "display": "~37k",
+    "note": "StoreLeads estimate; company says 'tens of thousands' of customers."
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Storefront MCP (products, carts, checkout URLs; B2B lists & quotes) and Store Management MCP.",
+     "sources": [
+      "https://docs.bigcommerce.com/developer/api-reference/mcp/overview",
+      "https://docs.bigcommerce.com/developer/api-reference/mcp/storefront"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "Storefront MCP lets shopper agents search, build carts and hand off to checkout.",
+     "sources": [
+      "https://docs.bigcommerce.com/developer/api-reference/mcp/storefront"
+     ]
+    },
+    "internal": {
+     "status": "beta",
+     "note": "Store Management MCP in early access for all active stores (Nov 2026).",
+     "sources": [
+      "https://docs.bigcommerce.com/developer/api-reference/mcp/store-management"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "unknown",
+     "sources": []
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Agent carts + checkout URLs via Storefront MCP",
+     "sources": [
+      "https://docs.bigcommerce.com/developer/api-reference/mcp/storefront"
+     ]
+    }
+   },
+   "summary": "MCP on both sides: storefront for shopper agents, store management in early access.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "woocommerce",
+   "name": "WooCommerce",
+   "segment": "web",
+   "owner": "Automattic (open source)",
+   "url": "https://woocommerce.com",
+   "clients": [
+    "ecommerce",
+    "SMB"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "Micro to mid-market",
+   "scale": {
+    "figure": 4337826,
+    "unit": "live stores",
+    "as_of": "2026-11-27",
+    "estimate": true,
+    "sources": [
+     "https://storeleads.app/reports/WooCommerce"
+    ],
+    "display": "4.3M",
+    "note": "StoreLeads detection count; 7M+ plugin installs."
+   },
+   "mcp": {
+    "native": {
+     "status": "beta",
+     "note": "Official MCP integration in developer preview via the WordPress MCP Adapter.",
+     "sources": [
+      "https://developer.woocommerce.com/docs/features/mcp/",
+      "https://developer.woocommerce.com/2026/10/21/woocommerce-11-3-mcp/"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "beta",
+     "note": "Product CRUD, order queries and status updates from AI clients.",
+     "sources": [
+      "https://developer.woocommerce.com/docs/features/mcp/"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "note": "No native chatbot; plugins only.",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "unknown",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Open-source MCP in developer preview for store admins.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "webflow",
+   "name": "Webflow",
+   "segment": "web",
+   "owner": "Webflow (private)",
+   "url": "https://webflow.com",
+   "clients": [
+    "marketing sites",
+    "agencies",
+    "ecommerce"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "SMB to enterprise",
+   "scale": {
+    "figure": 300000,
+    "unit": "organizations",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://webflow.com/company/about"
+    ],
+    "display": "300k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official Webflow MCP server (MCP 2.0) to design, build and manage sites.",
+     "sources": [
+      "https://developers.webflow.com/mcp/reference/overview",
+      "https://webflow.com/updates/introducing-mcp-2-0"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "Teams manage CMS, pages and design via AI tools.",
+     "sources": [
+      "https://help.webflow.com/hc/en-us/articles/52536562285203-Webflow-MCP-server-overview"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "sources": []
+    },
+    "assistant": {
+     "value": "beta",
+     "name": "Webflow AI Assistant (contextual help in public beta; agentic version rolling out)",
+     "sources": [
+      "https://webflow.com/updates/webflow-ai",
+      "https://help.webflow.com/hc/en-us/articles/33961195523603-Get-contextual-help-using-Webflow-with-the-Webflow-AI-Assistant"
+     ]
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "unknown",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Builder-focused MCP; less relevant to restaurant/shop storefront commerce.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "mailchimp",
+   "name": "Mailchimp",
+   "segment": "marketing",
+   "owner": "Intuit (NASDAQ: INTU)",
+   "url": "https://mailchimp.com",
+   "clients": [
+    "SMB marketing",
+    "ecommerce"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "Micro / small",
+   "scale": {
+    "figure": 11000000,
+    "unit": "users",
+    "as_of": "2026",
+    "estimate": true,
+    "sources": [
+     "https://www.emailtooltester.com/en/blog/most-popular-email-service-providers/"
+    ],
+    "display": "11M+",
+    "note": "Mailchimp's own '11M+' claim via third party; last paid figure 800k (2021)."
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official Intuit Mailchimp Claude connector + ChatGPT app; docs MCP; Transactional (Mandrill) MCP.",
+     "sources": [
+      "https://marketmcp.dev/servers/intuit-mailchimp-claude-connector/",
+      "https://mailchimp.com/developer/marketing/build/ai-tools/mcp-server/"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "Plans/designs campaigns and saves drafts from Claude/ChatGPT; does not send or read audiences.",
+     "sources": [
+      "https://www.audienceful.com/blog/mailchimp-mcp",
+      "https://mailchimp.com/solutions/ai-tools/"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "sources": []
+    },
+    "assistant": {
+     "value": "beta",
+     "name": "Intuit Assist / Intuit Intelligence (beta) + Analytics AI",
+     "sources": [
+      "https://mailchimp.com/solutions/ai-tools/"
+     ]
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "Write with AI, send-time optimisation, AI flows",
+     "sources": [
+      "https://mailchimp.com/solutions/ai-tools/"
+     ]
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT, Claude, Perplexity, Codex, Google Workspace",
+     "sources": [
+      "https://mailchimp.com/solutions/ai-tools/"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Strong generative marketing and LLM apps, but its official connectors only draft; no account-wide MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "klaviyo",
+   "name": "Klaviyo",
+   "segment": "marketing",
+   "owner": "Klaviyo (NYSE: KVYO)",
+   "url": "https://www.klaviyo.com",
+   "clients": [
+    "ecommerce brands",
+    "retail"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "SMB to enterprise",
+   "scale": {
+    "figure": 211000,
+    "unit": "customers",
+    "as_of": "2026-09-30",
+    "estimate": false,
+    "sources": [
+     "https://investors.klaviyo.com/newsroom/news/news-details/2026/Klaviyo-Delivers-Solid-Q3-with-Enterprise-Growth-Multi-Product-Strength-and-Agent-Traction/default.aspx"
+    ],
+    "display": "211k"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official remote MCP at mcp.klaviyo.com (OAuth; read-only mode).",
+     "sources": [
+      "https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "Customer Agent is a first-party shopper chatbot, not an MCP channel.",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "Marketers query and change profiles, campaigns, flows and reports; Customer Agent config tools in beta.",
+     "sources": [
+      "https://developers.klaviyo.com/en/v2026-07-15/docs/klaviyo_mcp_server_available_tools"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "beta",
+     "name": "Klaviyo Customer Agent (beta APIs)",
+     "sources": [
+      "https://help.klaviyo.com/hc/en-us/articles/50972372091163"
+     ]
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Klaviyo agents (Q3 2026 'agent traction')",
+     "sources": [
+      "https://investors.klaviyo.com/newsroom/news/news-details/2026/Klaviyo-Delivers-Solid-Q3-with-Enterprise-Growth-Multi-Product-Strength-and-Agent-Traction/default.aspx"
+     ]
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "MCP for Claude/ChatGPT/Cursor",
+     "sources": [
+      "https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Official MCP plus a shopper-facing Customer Agent; also extends Shopify Sidekick.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "hubspot",
+   "name": "HubSpot",
+   "segment": "marketing",
+   "owner": "HubSpot (NYSE: HUBS)",
+   "url": "https://www.hubspot.com",
+   "clients": [
+    "SMB/mid-market B2B & B2C",
+    "services"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "SMB to mid-market",
+   "scale": {
+    "figure": 311704,
+    "unit": "customers",
+    "as_of": "2026-09-30",
+    "estimate": false,
+    "sources": [
+     "https://hubspot.gcs-web.com/news-releases/news-release-details/hubspot-reports-q3-2026-results"
+    ],
+    "display": "312k"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official remote HubSpot MCP server.",
+     "sources": [
+      "https://developers.hubspot.com/ai-tools/mcp",
+      "https://developers.hubspot.com/docs/build-with-ai/remote-mcp-server"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "CRM read/write from AI clients.",
+     "sources": [
+      "https://developers.hubspot.com/docs/build-with-ai/remote-mcp-server"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "Breeze Customer Agent (18k customers by Jul 2026)",
+     "sources": [
+      "https://www.fool.com/earnings/call-transcripts/2026/08/12/hubspot-hubs-q2-2026-earnings-call-transcript/"
+     ]
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Breeze Assistant / agents",
+     "sources": [
+      "https://www.fool.com/earnings/call-transcripts/2026/08/12/hubspot-hubs-q2-2026-earnings-call-transcript/"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "Breeze content agents",
+     "sources": [
+      "https://www.fool.com/earnings/call-transcripts/2026/08/12/hubspot-hubs-q2-2026-earnings-call-transcript/"
+     ]
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "MCP for Claude/ChatGPT",
+     "sources": [
+      "https://developers.hubspot.com/ai-tools/mcp"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Mature: official MCP, customer agent on thousands of accounts, content agents.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "constantcontact",
+   "name": "Constant Contact",
+   "segment": "marketing",
+   "owner": "Clearlake / Siris (private)",
+   "url": "https://www.constantcontact.com",
+   "clients": [
+    "SMB marketing",
+    "nonprofits",
+    "franchises"
+   ],
+   "regions": [
+    "US-led, global"
+   ],
+   "size_focus": "Micro / small",
+   "scale": {
+    "figure": 460000,
+    "unit": "small businesses & nonprofits",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-constant-contact-idr-at-b-outlook-stable-05-02-2026"
+    ],
+    "display": "460k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official MCP server for Claude, ChatGPT, Cursor, Codex (requires an MCP-type app).",
+     "sources": [
+      "https://qa.developer.constantcontact.com/mcp_server",
+      "https://agentreadysmb.com/works-with-ai/constant-contact/"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "Draft campaigns and social posts, manage contacts; human approves every send.",
+     "sources": [
+      "https://qa.developer.constantcontact.com/mcp_server"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "yes",
+     "name": "AI drafting via MCP and in-app",
+     "sources": [
+      "https://agentreadysmb.com/works-with-ai/constant-contact/"
+     ]
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT, Claude",
+     "sources": [
+      "https://qa.developer.constantcontact.com/api_guide/mcp-server/connect-chatgpt"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Official MCP for SMB marketers; source docs are on a 'qa.' subdomain, treat as provisional.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "calendly",
+   "name": "Calendly",
+   "segment": "booking",
+   "owner": "Calendly (private)",
+   "url": "https://calendly.com",
+   "clients": [
+    "professionals",
+    "services",
+    "sales teams"
+   ],
+   "regions": [
+    "Global (240+ countries)"
+   ],
+   "size_focus": "Solo to enterprise",
+   "scale": {
+    "figure": 50000000,
+    "unit": "people using the platform",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://calendly.com/fr/about"
+    ],
+    "display": "50M+",
+    "note": "Users, not paying businesses."
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official hosted MCP at mcp.calendly.com (OAuth 2.1).",
+     "sources": [
+      "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
+      "https://calendly.com/blog/mcp-server"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "The MCP acts for the account owner; no invitee-agent booking channel found.",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "Check availability, book/cancel, create event types and links.",
+     "sources": [
+      "https://developer.calendly.com/docs/mcp/supported-tools"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT, Claude",
+     "sources": [
+      "https://calendly.com/help/connect-calendly-to-your-ai-tools"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Official MCP for the account owner's own assistant.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "acuity",
+   "name": "Acuity Scheduling",
+   "segment": "booking",
+   "owner": "Squarespace",
+   "url": "https://acuityscheduling.com",
+   "clients": [
+    "services/appointments",
+    "salons",
+    "wellness",
+    "coaches"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "Solo / small",
+   "scale": {
+    "figure": 250000,
+    "unit": "businesses",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://acuityscheduling.com/"
+    ],
+    "display": "250k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "No Acuity MCP found; Squarespace's MCP covers domains and commerce only.",
+     "sources": [
+      "https://developers.squarespace.com/mcp/overview"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "Booking Assistant AI chat widget (recommends services, shows times, waitlists)",
+     "sources": [
+      "https://help.acuityscheduling.com/hc/en-us/articles/48750148739085-Add-an-AI-powered-chat-widget-to-your-scheduling-page",
+      "https://forum.acuityscheduling.com/topic/7407-introducing-booking-assistant-a-conversational-new-way-for-your-clients-to-book/"
+     ]
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "no",
+     "note": "Hands off to normal checkout.",
+     "sources": []
+    }
+   },
+   "summary": "This is the Squarespace product with a customer-facing chatbot: the AI Booking Assistant (Standard/Premium plans).",
+   "last_checked": "2026-12-05",
+   "also_in": [
+    "web"
+   ]
+  },
+  {
+   "id": "mindbody",
+   "name": "Mindbody",
+   "segment": "booking",
+   "owner": "Playlist (merged with EGYM 2026)",
+   "url": "https://www.mindbodyonline.com",
+   "clients": [
+    "fitness",
+    "wellness",
+    "salons/spas"
+   ],
+   "regions": [
+    "US",
+    "UK",
+    "AU",
+    "CA"
+   ],
+   "size_focus": "Small to mid-size studios",
+   "scale": {
+    "figure": 40000,
+    "unit": "businesses",
+    "as_of": "2026-03",
+    "estimate": false,
+    "sources": [
+     "https://www.playlist.com/press/playlist-and-egym-complete-merger-power-worlds-most-comprehensive-fitness-and-wellness"
+    ],
+    "display": "40k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "community",
+     "note": "No official MCP; Composio offers a third-party connector.",
+     "sources": [
+      "https://composio.dev/toolkits/mindbody/framework/chatgpt"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "community",
+     "note": "",
+     "sources": [
+      "https://composio.dev/toolkits/mindbody/framework/chatgpt"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "AI Concierge: 24/7 web chat, texts and bookings",
+     "sources": [
+      "https://www.mindbodyonline.com/business/ai-concierge"
+     ]
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "yes",
+     "name": "AI Concierge handles missed calls",
+     "sources": [
+      "https://www.mindbodyonline.com/business/education/blog/ai-concierge-your-24-7-ai-front-desk-assistant"
+     ]
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "AI Concierge books classes/appointments",
+     "sources": [
+      "https://www.mindbodyonline.com/business/ai-concierge"
+     ]
+    }
+   },
+   "summary": "AI front desk (chat, text, missed calls) is native; MCP only via third parties.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "fresha",
+   "name": "Fresha",
+   "segment": "booking",
+   "owner": "Fresha (private)",
+   "url": "https://www.fresha.com",
+   "clients": [
+    "salons",
+    "barbers",
+    "spas",
+    "wellness"
+   ],
+   "regions": [
+    "Global (120+ countries)"
+   ],
+   "size_focus": "Solo to chains",
+   "scale": {
+    "figure": 140000,
+    "unit": "partner businesses",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://www.fresha.com/blog/Fresha-Secures-Long-Term-Global-Industry-Partnerships-Across-the-Worlds-Leading-Hairdressing-and-Beauty-Events"
+    ],
+    "display": "140k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official public MCP server (client-facing): live availability, pricing, reviews, locations.",
+     "sources": [
+      "https://www.fresha.com/blog/fresha-chatgpt-claude-beauty-wellness-bookings",
+      "https://www.businesswire.com/news/home/20260804452505/en/Fresha-Becomes-First-Beauty-and-Wellness-Marketplace-to-Launch-Bookings-via-ChatGPT-and-Claude"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "ChatGPT and Claude find salons and send customers to Fresha to book and pay (Aug 2026).",
+     "sources": [
+      "https://www.fresha.com/blog/fresha-chatgpt-claude-beauty-wellness-bookings"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "No business-side API/MCP as of Nov 2026.",
+     "sources": [
+      "https://cotlet.dev/api-mcp-status/fresha"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT, Claude",
+     "sources": [
+      "https://www.fresha.com/blog/fresha-chatgpt-claude-beauty-wellness-bookings"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "note": "Hands off to Fresha to book/pay.",
+     "sources": []
+    }
+   },
+   "summary": "First beauty marketplace bookable through ChatGPT and Claude via a public client-facing MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "vagaro",
+   "name": "Vagaro",
+   "segment": "booking",
+   "owner": "Vagaro (private)",
+   "url": "https://www.vagaro.com",
+   "clients": [
+    "salons",
+    "spas",
+    "fitness"
+   ],
+   "regions": [
+    "US",
+    "CA",
+    "UK",
+    "AU"
+   ],
+   "size_focus": "Solo / small",
+   "scale": {
+    "figure": 100000,
+    "unit": "businesses",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://www.vagaro.com/pro/about-us"
+    ],
+    "display": "100k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "community",
+     "note": "No official MCP; third-party browser-session bridges only.",
+     "sources": [
+      "https://cotlet.dev/integrations/vagaro-api-mcp-server"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "community",
+     "note": "",
+     "sources": [
+      "https://cotlet.dev/integrations/vagaro-api-mcp-server"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "Vera Receptionist chatbot (chat/text, books & reschedules)",
+     "sources": [
+      "https://www.vagaro.com/pro/updates/vera-receptionist",
+      "https://support.vagaro.com/hc/en-us/articles/31806231306779-Set-Up-A-Chatbot-for-Your-Business-with-Vera-Receptionist"
+     ]
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "note": "Vera doesn't answer calls.",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "no",
+     "sources": []
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Vera books in chat",
+     "sources": [
+      "https://www.vagaro.com/pro/updates/vera-receptionist"
+     ]
+    }
+   },
+   "summary": "Native AI receptionist for chat/text; no voice and no official MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "booksy",
+   "name": "Booksy",
+   "segment": "booking",
+   "owner": "Booksy (private)",
+   "url": "https://booksy.com",
+   "clients": [
+    "barbers",
+    "salons",
+    "beauty"
+   ],
+   "regions": [
+    "US",
+    "UK",
+    "PL",
+    "ES",
+    "BR"
+   ],
+   "size_focus": "Solo / small",
+   "scale": {
+    "figure": 330000,
+    "unit": "professionals",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://biz.booksy.com/"
+    ],
+    "display": "330k+",
+    "note": "Unit is professionals, not businesses."
+   },
+   "mcp": {
+    "native": {
+     "status": "partner",
+     "note": "First-party ChatGPT plugin; no public MCP.",
+     "sources": [
+      "https://biz.booksy.com/blog/how-to-get-booked-through-chatgpt-the-booksy-plugin-explained"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "Clients in the US see open slots and book via ChatGPT; listed in Google AI booking.",
+     "sources": [
+      "https://biz.booksy.com/blog/how-to-get-booked-through-chatgpt-the-booksy-plugin-explained",
+      "https://biz.booksy.com/features/ai-search"
+     ]
+    },
+    "internal": {
+     "status": "community",
+     "note": "Business side only via third-party bridges.",
+     "sources": [
+      "https://cotlet.dev/api-mcp-status/booksy"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT plugin",
+     "sources": [
+      "https://biz.booksy.com/blog/how-to-get-booked-through-chatgpt-the-booksy-plugin-explained"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Booking via ChatGPT",
+     "sources": [
+      "https://biz.booksy.com/blog/how-to-get-booked-through-chatgpt-the-booksy-plugin-explained"
+     ]
+    }
+   },
+   "summary": "Client-facing AI booking (ChatGPT, Google AI) with zero provider setup.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "quickbooks",
+   "name": "QuickBooks",
+   "segment": "backoffice",
+   "owner": "Intuit (NASDAQ: INTU)",
+   "url": "https://quickbooks.intuit.com",
+   "clients": [
+    "SMB accounting",
+    "payroll",
+    "payments"
+   ],
+   "regions": [
+    "US",
+    "CA",
+    "UK",
+    "AU"
+   ],
+   "size_focus": "Micro to mid-market",
+   "scale": {
+    "figure": 8900000,
+    "unit": "Online paying customers (Intuit Online ecosystem)",
+    "as_of": "2026-07-31",
+    "estimate": false,
+    "sources": [
+     "https://investors.intuit.com/_assets/_7ab1f4e5d22c70eca7a30acf11891d3d/intuit/db/946/10378/webcast_transcript/Q4+FY26+Earnings+Script.pdf"
+    ],
+    "display": "8.9M",
+    "note": "Broader than QuickBooks Online alone."
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official hosted MCP (ai-inc.quickbooks.intuit.com) behind the ChatGPT plugin; separate open-source local server.",
+     "sources": [
+      "https://quickbooks.intuit.com/llms.txt",
+      "https://github.com/intuit/quickbooks-online-mcp-server/tree/main"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "US QuickBooks Online customers connect ChatGPT and other assistants.",
+     "sources": [
+      "https://quickbooks.intuit.com/learn-support/en-us/help-article/mobile-and-apps/connect-quickbooks-online-chatgpt/L0RDe9RPd_US_en_US",
+      "https://quickbooks.intuit.com/ai-integrations/"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Intuit AI agents (Accounting, Customer, Payments, Finance, Payroll…)",
+     "sources": [
+      "https://quickbooks.intuit.com/learn-support/en-us/help-article/accounting-bookkeeping/overview-agents-quickbooks-online/L9irCAtK4_US_en_US"
+     ]
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT, Claude, Gemini",
+     "sources": [
+      "https://quickbooks.intuit.com/ai-integrations/"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Agents in-product plus an official hosted MCP used by ChatGPT.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "xero",
+   "name": "Xero",
+   "segment": "backoffice",
+   "owner": "Xero (ASX: XRO)",
+   "url": "https://www.xero.com",
+   "clients": [
+    "SMB accounting",
+    "accountants"
+   ],
+   "regions": [
+    "AU",
+    "NZ",
+    "UK",
+    "US",
+    "SG",
+    "ZA"
+   ],
+   "size_focus": "Micro to small",
+   "scale": {
+    "figure": 5000000,
+    "unit": "customers",
+    "as_of": "2026-07",
+    "estimate": false,
+    "sources": [
+     "https://www.xero.com/us/media-releases/xero-announces-new-ai-innovations-xerocon-london/"
+    ],
+    "display": "5M"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official hosted MCP at api.xero.com/mcp/v1, included with paid plans.",
+     "sources": [
+      "https://developer.xero.com/documentation/guides/remote-mcp/overview/",
+      "https://developer.xero.com/faq/remote-mcp"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "MCP usage up 10x Dec 2025–May 2026; 1M+ API calls by Jun 2026.",
+     "sources": [
+      "https://www.xero.com/sg/media-releases/new-ai-innovations-xerocon-denver/"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "JAX agentic platform (Jul 2026)",
+     "sources": [
+      "https://www.xero.com/us/media-releases/xero-announces-new-ai-innovations-xerocon-london/"
+     ]
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "MCP clients",
+     "sources": [
+      "https://developer.xero.com/documentation/guides/remote-mcp/overview/"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "JAX agents plus hosted MCP in paid plans; strong in APAC.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "gusto",
+   "name": "Gusto",
+   "segment": "backoffice",
+   "owner": "Gusto (private)",
+   "url": "https://gusto.com",
+   "clients": [
+    "SMB payroll",
+    "HR"
+   ],
+   "regions": [
+    "US"
+   ],
+   "size_focus": "Small",
+   "scale": {
+    "figure": 500000,
+    "unit": "small businesses",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://gusto.com/company-news/500k-customer-milestone"
+    ],
+    "display": "500k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Gusto MCP for ChatGPT, Claude and Slack.",
+     "sources": [
+      "https://gusto.com/product/integrations/gusto_mcp",
+      "https://support.gusto.com/article/250715155353740/connect-gusto-to-chatgpt-claude-and-slack"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "Run payroll, fix timesheets, onboard staff with human approval.",
+     "sources": [
+      "https://gusto.com/product/agents/chatgpt"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "sources": []
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Gus in-app assistant",
+     "sources": [
+      "https://gusto.com/product/agents"
+     ]
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "no",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT plugin, Claude, Slack",
+     "sources": [
+      "https://gusto.com/company-news/gusto-plugin-in-chatgpt"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Payroll from ChatGPT/Claude (tips, bonuses, timesheets) via official MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "7shifts",
+   "name": "7shifts",
+   "segment": "backoffice",
+   "owner": "7shifts (private)",
+   "url": "https://www.7shifts.com",
+   "clients": [
+    "restaurants (scheduling/labour)"
+   ],
+   "regions": [
+    "US",
+    "CA"
+   ],
+   "size_focus": "Independents to groups",
+   "scale": {
+    "figure": 55000,
+    "unit": "restaurants",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://www.7shifts.com/customers/"
+    ],
+    "display": "55k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official MCP at developers.7shifts.com/mcp; read-only.",
+     "sources": [
+      "https://developers.7shifts.com/docs/mcp-server",
+      "https://developers.7shifts.com/changelog/changelog-post-v220261001"
+     ]
+    },
+    "client": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    },
+    "internal": {
+     "status": "live",
+     "note": "Read schedules, employees, punches and labour data; cannot publish or edit.",
+     "sources": [
+      "https://developers.7shifts.com/docs/mcp-server"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "no",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "no",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "Claude/ChatGPT via MCP",
+     "sources": [
+      "https://developers.7shifts.com/docs/build-with-ai"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "Restaurant labour data available read-only through an official MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "yelp",
+   "name": "Yelp for Business",
+   "segment": "reviews",
+   "owner": "Yelp (NYSE: YELP)",
+   "url": "https://business.yelp.com",
+   "clients": [
+    "restaurants",
+    "home & local services",
+    "retail"
+   ],
+   "regions": [
+    "US",
+    "CA"
+   ],
+   "size_focus": "Local SMB",
+   "scale": {
+    "figure": 509000,
+    "unit": "paying advertising locations",
+    "as_of": "2026-09-30",
+    "estimate": false,
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000075/yelp-20260930.htm"
+    ],
+    "display": "509k"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official open-source yelp-mcp (natural-language local search, details, reservations when enabled).",
+     "sources": [
+      "https://github.com/Yelp/yelp-mcp"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "Reservations and waitlist inside ChatGPT for US/Canada (Aug 2026).",
+     "sources": [
+      "https://blog.yelp.com/news/yelp-chatgpt-integration/"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "",
+     "sources": []
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "unknown",
+     "sources": []
+    },
+    "assistant": {
+     "value": "unknown",
+     "sources": []
+    },
+    "voice": {
+     "value": "yes",
+     "name": "Yelp Host & Yelp Receptionist AI phone agents",
+     "sources": [
+      "https://business.yelp.com/restaurants/products/yelp-host/",
+      "https://blog.yelp.com/news/yelp-host-yelp-receptionist-launch/"
+     ]
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "ChatGPT",
+     "sources": [
+      "https://blog.yelp.com/news/yelp-chatgpt-integration/"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "Book / waitlist in ChatGPT",
+     "sources": [
+      "https://blog.yelp.com/news/yelp-chatgpt-integration/"
+     ]
+    }
+   },
+   "summary": "AI phone agents for businesses plus booking/waitlist inside ChatGPT and an official MCP.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "gbp",
+   "name": "Google Business Profile",
+   "segment": "reviews",
+   "owner": "Alphabet (NASDAQ: GOOGL)",
+   "url": "https://www.google.com/business/",
+   "clients": [
+    "all local businesses"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "All sizes",
+   "scale": {
+    "figure": null,
+    "unit": "business profiles",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://support.google.com/business/answer/16190256?hl=en-GB"
+    ],
+    "display": "Undisclosed"
+   },
+   "mcp": {
+    "native": {
+     "status": "none",
+     "note": "No GBP MCP server; Google instead co-developed UCP with Shopify.",
+     "sources": [
+      "https://www.shopify.com/news/spring-26-edition-dev"
+     ]
+    },
+    "client": {
+     "status": "live",
+     "note": "AI Mode calls businesses for price/availability and books via partners; businesses can opt out (agentic, not MCP).",
+     "sources": [
+      "https://support.google.com/business/answer/16190256?hl=en-GB",
+      "https://support.google.com/websearch/answer/17104441?co=GENIE.Platform%3DDesktop&hl=en"
+     ]
+    },
+    "internal": {
+     "status": "none",
+     "note": "Owners manage profiles in the Gemini app (not MCP).",
+     "sources": [
+      "https://support.google.com/business/answer/17142585?co=GENIE.Platform%3DDesktop&hl=en"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "beta",
+     "name": "AI messaging agent for Search/Maps chats (early-access pilot)",
+     "sources": [
+      "https://www.seroundtable.com/google-business-profiles-ai-powered-messaging-42419.html"
+     ]
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Gemini manages Business Profile",
+     "sources": [
+      "https://support.google.com/business/answer/17142585?co=GENIE.Platform%3DDesktop&hl=en"
+     ]
+    },
+    "voice": {
+     "value": "no",
+     "note": "Google's AI calls businesses rather than answering for them.",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "Gemini",
+     "sources": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/gemini-features-for-businesses/"
+     ]
+    },
+    "agentic": {
+     "value": "yes",
+     "name": "AI Mode agentic booking via partners",
+     "sources": [
+      "https://support.google.com/business/answer/16190256?hl=en-GB"
+     ]
+    }
+   },
+   "summary": "Agents act on behalf of consumers (AI calling and booking); a customer-chat agent is in pilot.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "zendesk",
+   "name": "Zendesk",
+   "segment": "reviews",
+   "owner": "Hellman & Friedman / Permira (private)",
+   "url": "https://www.zendesk.com",
+   "clients": [
+    "customer service",
+    "retail & ecommerce"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "SMB to enterprise",
+   "scale": {
+    "figure": 80000,
+    "unit": "companies",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://www.zendesk.com/why-zendesk/zendesk-vs-intercom/"
+    ],
+    "display": "80k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "beta",
+     "note": "Zendesk MCP Server via External AI early-access programme; MCP client GA.",
+     "sources": [
+      "https://support.zendesk.com/hc/en-us/articles/11400026079130-Connecting-external-AI-agents-to-the-Zendesk-MCP-server-or-Zendesk-AI-agents-EAP",
+      "https://support.zendesk.com/hc/en-us/articles/11105393853210-Announcing-the-general-availability-of-the-MCP-client"
+     ]
+    },
+    "client": {
+     "status": "beta",
+     "note": "External agents (ChatGPT, Gemini, Copilot) can reach Zendesk AI agents/actions in EAP.",
+     "sources": [
+      "https://www.zendesk.com/service/ai/ai-agents/zendesk-bridge/"
+     ]
+    },
+    "internal": {
+     "status": "beta",
+     "note": "Tickets, knowledge and governed actions to external AI with human confirmation.",
+     "sources": [
+      "https://support.zendesk.com/hc/en-us/articles/11400026079130-Connecting-external-AI-agents-to-the-Zendesk-MCP-server-or-Zendesk-AI-agents-EAP"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "Zendesk AI agents (Resolution Platform)",
+     "sources": [
+      "https://www.zendesk.com/newsroom/articles/relate-2026/"
+     ]
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Autonomous Service Workforce / copilot",
+     "sources": [
+      "https://www.zendesk.com/newsroom/articles/relate-2026/"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "beta",
+     "name": "ChatGPT, Gemini, Copilot, Claude via MCP (EAP)",
+     "sources": [
+      "https://www.zendesk.com/service/ai/ai-agents/zendesk-bridge/"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "AI agents are core; MCP in early access on both sides.",
+   "last_checked": "2026-12-05"
+  },
+  {
+   "id": "intercom",
+   "name": "Intercom (Fin)",
+   "segment": "reviews",
+   "owner": "Fin (formerly Intercom, private)",
+   "url": "https://www.intercom.com",
+   "clients": [
+    "customer service",
+    "ecommerce",
+    "SaaS"
+   ],
+   "regions": [
+    "Global"
+   ],
+   "size_focus": "SMB to enterprise",
+   "scale": {
+    "figure": 30000,
+    "unit": "companies",
+    "as_of": "2026",
+    "estimate": false,
+    "sources": [
+     "https://fin.ai/about"
+    ],
+    "display": "30k+"
+   },
+   "mcp": {
+    "native": {
+     "status": "live",
+     "note": "Official Intercom MCP server.",
+     "sources": [
+      "https://developers.intercom.com/docs/guides/mcp/"
+     ]
+    },
+    "client": {
+     "status": "beta",
+     "note": "Fin Agent API MCP (beta) lets customer-facing agents ask Fin and run procedures.",
+     "sources": [
+      "https://www.intercom.com/help/en/articles/15481203-fin-agent-api-mcp-server"
+     ]
+    },
+    "internal": {
+     "status": "live",
+     "note": "External AI clients access Intercom data and delegate tasks to Fin Operator.",
+     "sources": [
+      "https://developers.intercom.com/docs/guides/fin-operator-mcp"
+     ]
+    }
+   },
+   "ai": {
+    "chatbot": {
+     "value": "yes",
+     "name": "Fin AI Agent",
+     "sources": [
+      "https://fin.ai/learn/what-is-fin-ai-agent"
+     ]
+    },
+    "assistant": {
+     "value": "yes",
+     "name": "Fin Operator / Copilot",
+     "sources": [
+      "https://developers.intercom.com/docs/guides/fin-operator-mcp"
+     ]
+    },
+    "voice": {
+     "value": "unknown",
+     "sources": []
+    },
+    "content": {
+     "value": "unknown",
+     "sources": []
+    },
+    "llm_apps": {
+     "value": "yes",
+     "name": "MCP clients",
+     "sources": [
+      "https://developers.intercom.com/docs/guides/mcp/"
+     ]
+    },
+    "agentic": {
+     "value": "no",
+     "sources": []
+    }
+   },
+   "summary": "AI-first support: Fin chatbot plus MCP for operators and customer-facing agents.",
+   "last_checked": "2026-12-05"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "entries": [
+  {"date": "2026-12-05", "platform": "all", "type": "launch", "summary": "Tracker launched with 52 merchant-facing platforms across 8 segments, scored on three MCP dimensions and six AI capabilities."},
+  {"date": "2026-12-05", "platform": "quandoo", "type": "status", "summary": "Quandoo ended consumer bookings on 1 Oct 2026 and goes fully offline by 31 Dec 2026.", "url": "https://restaurantbookingsystem.com/compare/quandoo-alternatives/"},
+  {"date": "2026-11-30", "platform": "godaddy", "type": "mcp", "summary": "GoDaddy MCP 7.0.2 adds OAuth and 61 new tools.", "url": "https://developer.godaddy.com/en/docs/api-users/changelog/godaddy-mcp-7-0-2"},
+  {"date": "2026-11-19", "platform": "bigcommerce", "type": "mcp", "summary": "BigCommerce Store Management MCP opens in early access to all active stores.", "url": "https://docs.bigcommerce.com/developer/api-reference/mcp/store-management"},
+  {"date": "2026-11-12", "platform": "square", "type": "ai", "summary": "Square makes Squaremates generally available to US sellers and ships an improved Square MCP and a new Square CLI.", "url": "https://squareup.com/us/en/press/introducing-squaremates"},
+  {"date": "2026-11-10", "platform": "clover", "type": "ai", "summary": "Clover launches an AI Website Builder and SEO/answer-engine optimisation for AI shopping.", "url": "https://www.globenewswire.com/news-release/2026/11/10/3399522/0/en/clover-helps-small-businesses-get-discovered-and-sell-anywhere-in-the-age-of-ai-shopping.html"},
+  {"date": "2026-11-06", "platform": "thefork", "type": "corporate", "summary": "American Express acquires TheFork, adding it to Resy/Tock.", "url": "https://www.repubblica.it/en/economy/2026/11/06/news/american_express_acquires_thefork_the_payments_giant_sets_its_sights_on_the_european_restaurant_sector-425704762/"},
+  {"date": "2026-08-10", "platform": "yelp", "type": "client", "summary": "Yelp brings reservations and waitlist to ChatGPT (US & Canada).", "url": "https://blog.yelp.com/news/yelp-chatgpt-integration/"},
+  {"date": "2026-08-04", "platform": "fresha", "type": "client", "summary": "Fresha launches beauty & wellness bookings via ChatGPT and Claude.", "url": "https://www.businesswire.com/news/home/20260804452505/en/Fresha-Becomes-First-Beauty-and-Wellness-Marketplace-to-Launch-Bookings-via-ChatGPT-and-Claude"},
+  {"date": "2026-07-01", "platform": "square", "type": "client", "summary": "Square launches a ChatGPT app and Claude plugin so diners can order from US food & beverage sellers.", "url": "https://squareup.com/us/en/press/claude-chatgpt-integrations"},
+  {"date": "2026-06-17", "platform": "shopify", "type": "client", "summary": "Shopify Spring '26: UCP and Catalog API self-serve for every developer; Sidekick App Extensions open to all apps.", "url": "https://www.shopify.com/news/spring-26-edition-dev"}
+ ]
+}
